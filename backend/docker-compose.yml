@@ -1,0 +1,29 @@
+services:
+  api:
+    container_name: backend-template-api
+    depends_on:
+      - postgres
+    env_file:
+      - .env
+      
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+
+
+  postgres:
+      image: postgres:15
+      container_name: postgresdb
+      environment:
+        POSTGRES_USER: postgres
+        POSTGRES_PASSWORD: 12345678
+        POSTGRES_DB: qa_chat_automation_db
+      ports:
+        - "5432:5432"
+      volumes:
+        - qa-automation-app-data:/var/lib/postgresql/data
+
+volumes:
+  backend-template-data:

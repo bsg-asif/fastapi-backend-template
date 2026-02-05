@@ -1,0 +1,84 @@
+# General
+.dockerignore
+Dockerfile
+.git
+.gitignore
+.env
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+*.log
+*.sqlite3
+*.db
+*.DS_Store
+
+# Python
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+pip-wheel-metadata/
+.cache/
+*.pyo
+*.pyd
+*.so
+.Python
+__pypackages__/
+# Docker
+docker-compose.override.yml
+docker-compose.dev.yml
+docker-compose.test.yml
+docker-compose.prod.yml
+docker-compose.local.yml
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+# Jupyter Notebook
+.ipynb_checkpoints/
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# Node modules
+node_modules/
+# Build directories
+build/
+dist/
+# Environment variables
+.env
+.env.*
+# Temporary files
+tmp/
+temp/
+# Coverage reports
+coverage/
+.coverage
+htmlcov/
+.nyc_output/
+# Test reports
+test-reports/
+# Miscellaneous
+.DS_Store
+*.pem
+*.key
+*.crt
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*.tmp
